@@ -1,4 +1,4 @@
-## Diagrama
+## Diagrama de classes
 
 ````mermaid
 classDiagram
