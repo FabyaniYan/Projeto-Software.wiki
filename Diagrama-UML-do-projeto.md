@@ -75,6 +75,6 @@ classDiagram
     Moradora "1..*" -- "1" Casa : habita
     Casa "1" -- "1..*" Comodo : contém
     Cena "1" -- "1" ODS7 : referencia
-
+    Moradora ..> DispositivoEletrico : interage
 
 ````
