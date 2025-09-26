@@ -1,6 +1,7 @@
 ## Diagrama
 
-`classDiagram
+mermaid ‘’’
+ classDiagram
     class Cena {
         -numero: int
         -descricao: String
@@ -45,4 +46,4 @@
     Comodo <|-- HomeOffice
     Moradora "1..*" -- "1" Casa : Habita
     Cena "1" -- "1" ODS7 : Referencia
-`
+```
