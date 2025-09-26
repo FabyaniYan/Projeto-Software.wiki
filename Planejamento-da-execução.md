@@ -8,9 +8,7 @@ Com o storyboard pronto, passamos para a etapa de implementação no Alice. Ness
 
 Para a implementação, o grupo estruturou um cronograma simples em três etapas principais:
 
-Criação das cenas: montagem dos ambientes (sala, cozinha e quarto), inserção dos personagens Faby e Rute, posicionamento das câmeras e objetos interativos.
-
-Programação e testes: criação dos métodos de fala, movimentos e transições, com verificação do tempo de execução e ajustes de sincronização entre falas e ações.
-
-Ajustes finais: refinamento das falas, correção de pequenos erros e testes completos para garantir o funcionamento contínuo da animação.
+* Criação das cenas: montagem dos ambientes (sala, cozinha e quarto), inserção dos personagens Faby e Rute, posicionamento das câmeras e objetos interativos.
+* Programação e testes: criação dos métodos de fala, movimentos e transições, com verificação do tempo de execução e ajustes de sincronização entre falas e ações.
+* Ajustes finais: refinamento das falas, correção de pequenos erros e testes completos para garantir o funcionamento contínuo da animação.
 ***
