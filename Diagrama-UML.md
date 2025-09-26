@@ -72,11 +72,11 @@ classDiagram
     DispositivoEletrico <|-- Lampada
 
     %% Relações principais
-    Cena "1" -- "1..*" Moradora : envolve
-    Moradora "1..*" -- "1" Casa : habita
+    Cena "1" -- "1..*" Pessoa : envolve
+    Pessoa "1..*" -- "1" Casa : habita
     Casa "1" -- "1..*" Comodo : contém
     Cena "1" -- "1" ODS7 : referencia
-    Moradora ..> DispositivoEletrico : interage
+    Pessoa ..> DispositivoEletrico : interage
 
 ````
 
