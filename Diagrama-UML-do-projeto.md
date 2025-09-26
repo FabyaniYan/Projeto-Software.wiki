@@ -39,14 +39,6 @@ classDiagram
         descricao: String
     }
 
-    class Camera {
-        posicao: String
-    }
-
-    class MarcadorPosicao {
-        id: String
-    }
-
     class DispositivoEletrico {
         <<abstract>>
         estado: boolean
