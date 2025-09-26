@@ -3,74 +3,86 @@
 ````mermaid
 classDiagram
     class Cena {
-        -numero: int
-        -descricao: String
+        numero: int
+        descricao: String
     }
 
     class Moradora {
-        -nome: String
+        nome: String
     }
 
     class Casa {
-        -luzesAcesas: boolean
-        -aparelhosStandBy: boolean
+        luzesAcesas: boolean
+        aparelhosStandBy: boolean
     }
 
     class Comodo {
         <<abstract>>
-        -nome: String
-        -luzesAcesas: boolean
+        nome: String
+        luzesAcesas: boolean
     }
 
     class Cozinha {
-        -eletrodomesticosLigados: boolean
+        eletrodomesticosLigados: boolean
     }
 
     class Quarto {
-        -tipoLampada: String
+        tipoLampada: String
     }
 
     class HomeOffice {
-        -computadorLigado: boolean
-        -carregadoresConectados: boolean
+        computadorLigado: boolean
+        carregadoresConectados: boolean
     }
 
     class ODS7 {
-        -descricao: String
+        descricao: String
     }
 
-    %% Novas classes relevantes
-    class Camera
-    class MarcadorPosicao
+    class Camera {
+        posicao: String
+    }
+
+    class MarcadorPosicao {
+        id: String
+    }
 
     class DispositivoEletrico {
         <<abstract>>
-        -estado: boolean
+        estado: boolean
     }
 
-    class Televisao
-    class Microondas
-    class Computador
-    class Lampada
+    class Televisao {
+        canal: String
+    }
+
+    class Microondas {
+        tempo: int
+    }
+
+    class Computador {
+        ligado: boolean
+    }
+
+    class Lampada {
+        tipo: String
+    }
+
+    %% Heranças
+    Comodo <|-- Cozinha
+    Comodo <|-- Quarto
+    Comodo <|-- HomeOffice
 
     DispositivoEletrico <|-- Televisao
     DispositivoEletrico <|-- Microondas
     DispositivoEletrico <|-- Computador
     DispositivoEletrico <|-- Lampada
 
-    %% Relações existentes
-    Cena "1" -- "1..*" Moradora : Envolve
-    Casa "1" -- "1..*" Comodo : Contém
-    Comodo <|-- Cozinha
-    Comodo <|-- Quarto
-    Comodo <|-- HomeOffice
-    Moradora "1..*" -- "1" Casa : Habita
-    Cena "1" -- "1" ODS7 : Referencia
+    %% Relações principais
+    Cena "1" -- "1..*" Moradora : envolve
+    Moradora "1..*" -- "1" Casa : habita
+    Casa "1" -- "1..*" Comodo : contém
+    Cena "1" -- "1" ODS7 : referencia
 
-    %% Novas relações
-    Casa *-- Camera
-    Casa *-- MarcadorPosicao
-    Comodo *-- DispositivoEletrico
-    Moradora ..> DispositivoEletrico : Interage
 
 ````
