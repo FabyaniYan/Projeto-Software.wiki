@@ -6,5 +6,11 @@
    Em seguida, foi elaborado um storyboard para organizar a narrativa, nele foram definidas as cenas, os diálogos dos personagens e a ordem cronológica das ações, o que ajudou a visualizar o resultado antes mesmo da animação ser criada.
 Com o storyboard pronto, passamos para a etapa de implementação no Alice. Nessa fase, criamos os cenários correspondentes aos cômodos da casa (sala, cozinha e quarto), inserimos os personagens Faby e Rute e adicionamos os objetos que fariam parte da interação, como lâmpadas, televisão, micro-ondas e computador. Também programamos os movimentos, falas e transições, respeitando a sequência planejada no storyboard.
 
-   Para organizar a execução do trabalho, o grupo estruturou um cronograma simples dividido em três etapas principais. Na primeira, ocorreu a criação das cenas, incluindo a montagem dos ambientes, posicionamento dos personagens e configuração inicial das câmeras. Na segunda, foram realizados os testes de funcionamento, verificando a sincronização das falas, o tempo das ações e a transição entre as cenas. Por fim, a terceira etapa foi dedicada aos ajustes finais, com correções de detalhes, refinamento da narrativa e revisão completa da animação antes da entrega.
+Para a implementação, o grupo estruturou um cronograma simples em três etapas principais:
+
+Criação das cenas: montagem dos ambientes (sala, cozinha e quarto), inserção dos personagens Faby e Rute, posicionamento das câmeras e objetos interativos.
+
+Programação e testes: criação dos métodos de fala, movimentos e transições, com verificação do tempo de execução e ajustes de sincronização entre falas e ações.
+
+Ajustes finais: refinamento das falas, correção de pequenos erros e testes completos para garantir o funcionamento contínuo da animação.
 ***
