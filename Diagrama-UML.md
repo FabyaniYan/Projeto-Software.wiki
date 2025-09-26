@@ -87,3 +87,22 @@ classDiagram
 ````
 
 ***
+
+
+
+**Abstração:** `DispositivoEletrico` representa a ideia geral de aparelhos; `Lampada` é uma realização concreta.
+
+**Modularização:** métodos de `Computador` isolam ações (ligar/desligar) em módulos independentes.
+
+**Encapsulamento:** atributos como `canal` em `Televisao` ou `tempo` em `Microondas` só são alterados por métodos.
+
+**Hierarquia/Herança:** `Comodo` é a classe-pai de `Sala`, `Cozinha`, `Quarto` e `HomeOffice`, que herdam seus atributos.
+
+**Typing (Tipos):** parâmetros dos métodos aceitam apenas objetos do tipo correto, como `Lamp` em `desligarLamps`.
+
+**Polimorfismo:** o mesmo método `desligarLamps` atua em diferentes lâmpadas (sala ou quarto).
+
+**Concorrência:** métodos de `Cena` usam *do together* para falas e desligamentos simultâneos.
+
+**Persistência de Estado:** o atributo `estado` em `DispositivoEletrico` mantém o objeto ligado ou desligado entre as cenas.
+
