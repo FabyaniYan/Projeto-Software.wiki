@@ -1,7 +1,7 @@
 ## Diagrama
 
 
-mermaid ‘’’
+‘’’
  classDiagram
     class Cena {
         -numero: int
