@@ -1,5 +1,5 @@
 ***
-## Diagrama de classes
+## Diagrama de classes do Projeto
 
 ````mermaid
 classDiagram
