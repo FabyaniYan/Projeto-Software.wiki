@@ -23,6 +23,10 @@ classDiagram
         luzesAcesas: boolean
     }
 
+    class Sala {
+        televisaoPresente: boolean
+    }
+
     class Cozinha {
         eletrodomesticosLigados: boolean
     }
@@ -62,6 +66,7 @@ classDiagram
     }
 
     %% Heranças
+    Comodo <|-- Sala
     Comodo <|-- Cozinha
     Comodo <|-- Quarto
     Comodo <|-- HomeOffice
@@ -77,6 +82,7 @@ classDiagram
     Casa "1" -- "1..*" Comodo : contém
     Cena "1" -- "1" ODS7 : referencia
     Pessoa ..> DispositivoEletrico : interage
+
 
 ````
 
