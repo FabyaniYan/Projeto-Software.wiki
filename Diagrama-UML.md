@@ -84,7 +84,10 @@ classDiagram
     Pessoa ..> DispositivoEletrico : interage
 
 
+
+
 ````
+
 
 ***
 
