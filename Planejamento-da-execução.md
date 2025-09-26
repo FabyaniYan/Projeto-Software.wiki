@@ -94,6 +94,7 @@ O recurso **“do together”** foi usado em vários métodos para permitir aç�
 * Em `desligarLamps`, as duas lâmpadas têm sua opacidade alterada simultaneamente.
   Isso dá mais realismo e **sincroniza os eventos**.
 
+---
 
 #### **Persistência de Estado do Objeto**
 
