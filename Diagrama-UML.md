@@ -8,7 +8,7 @@ classDiagram
         descricao: String
     }
 
-    class Moradora {
+    class Pessoa {
         nome: String
     }
 
